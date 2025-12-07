@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>weather</title>
+    <!-- linkes -->
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+    <link rel="stylesheet" href="./css/all.min.css">
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+    <main>
+        <nav class="navbar navbar-expand-lg nav-p bg-main">
+            <div class="container">
+                <img class="pe-3 img-width" src="./images/weather iimages1.png" alt="">
+                <a class="navbar-brand text-white fs-6 m-0" href="#">Weather <p class="p-font text-white m-0">Tagline
+                        goes here</p></a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                    aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav ms-auto mb-2 mb-lg-0 d-flex gap-4">
+                        <li class="nav-item">
+                            <a class="nav-link active text-white px-3 a-font" aria-current="page" href="#">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-white a-font" href="#">News</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-white a-font" href="#">Live cameras</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-white a-font" href="#">Photos</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-white a-font" href="#">Contact</a>
+                        </li>
+
+
+                    </ul>
+
+                </div>
+            </div>
+        </nav>
+        <section class="search find-location bg-img vh-100 bg-main  ">
+            <div class="container pt-3 text-white">
+                <form class="find-location d-flex justify-content-center align-items-center pt-4 position-relative">
+                    <input class=" w-75 rounded-pill border-0 " type="text" placeholder="Find your location..."
+                        id="search">
+                    <input type="button" class=" border-0 text-white btn-main rounded-pill position-absolute py-3 px-4"
+                        value="Find" id="submit">
+                </form>
+                <div class="container  text-white pt-5">
+                    <div class="row">
+
+                        <div class="today-temp col-md-4 p-3 card-d">
+
+                            
+                        </div>
+
+                        <div class=" tomorrow-temp col-md-4 p-3 text-center card-d">
+                        </div>
+    
+                        <div class="after-tom-temp col-md-4 p-3 text-center card-d" >
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+
+        </section>
+
+        <footer class="site-footer">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-8">
+                        <form action="#" class="find-location d-flex position-relative">
+                            <input class="rounded-pill border-0 mb-2" type="text"
+                                placeholder="Enter your email to subscribe...">
+                            <input
+                                class="rounded-pill btn-main text-white border-0 position-absolute end-0 p-3 mt-1 me-2"
+                                type="submit" value="Subscribe">
+                        </form>
+                    </div>
+                    <div class="col-md-3 col-md-offset-1">
+                        <div class="social-links">
+                            <a href="https://facebook.com"><i class="fa-brands fa-facebook-f"></i></a>
+                            <a href="https://twitter.com"><i class="fa-brands fa-twitter"></i></a>
+                            <a href="https://google.com"><i class="fa-brands fa-google-plus-g"></i></a>
+                            <a href="https://pinterest.com"><i class="fa-brands fa-pinterest"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <p class=" text-white a-font pt-2">Copyright 2014 Company name. Designed by Themezy. All rights reserved
+                </p>
+            </div>
+        </footer>
+    </main>
+
+
+
+
+
+
+
+
+
+
+
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <script src="./js/index.js"></script>
+</body>
+
+</html>
